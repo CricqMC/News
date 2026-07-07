@@ -1,0 +1,14 @@
+[
+  {
+    "date": "01 Juillet 2026",
+    "title": "Mise à jour 1.0 disponible !",
+    "text": "Le pack de mods a été mis à jour. Nouvelles features, corrections de bugs...",
+    "url": "https://github.com/CricqMC/News/releases/tag/1.0",
+    "thumbnail": "https://.../image.png"
+  },
+  {
+    "date": "15 Juin 2026",
+    "title": "Ouverture du serveur",
+    "text": "CricqMC ouvre ses portes ! Rejoins-nous pour découvrir l'aventure."
+  }
+]
